@@ -3,71 +3,91 @@
 # Yacine Dahmani
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0FBBA7&center=true&vCenter=true&width=500&height=50&lines=Undergraduate+CS+Student;Low-Level+Systems+Dev;Full-Stack+Developer;Building+Efficient+%26+Secure+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&height=45&lines=%3E_+yacine%40github%3A~%24+whoami;CS+Undergraduate+%7C+Algeria;Low-Level+Systems+%26+Backend;Simple%2C+Practical%2C+Maintainable+Code" alt="Typing SVG" />
 </p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-www.yacinedahmani.tech-000000?style=for-the-badge&logo=vercel&logoColor=0FBBA7)](https://www.yacinedahmani.tech/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yacinedahmani.tech-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://www.yacinedahmani.tech/)
+[![GitHub Followers](https://img.shields.io/github/followers/YacineDahmani?style=for-the-badge&logo=github&logoColor=38BDF8&label=Follow&color=0D1117&labelColor=0D1117)](https://github.com/YacineDahmani)
+
+</div>
 
 ---
 
-### Overview
-An Undergraduate Computer Science Student from Algeria, balancing the raw power of Low-Level Systems with the modern agility of Full-Stack Web Development. Focused on performance, efficiency, and clean architecture.
+## About
+
+<div align="center">
+  <a href="https://www.yacinedahmani.tech/" title="Open interactive terminal on yacinedahmani.tech">
+    <img src="./about-terminal.svg" alt="Yacine Dahmani Terminal" />
+  </a>
+</div>
 
 ---
 
 ## Ecosystem
 
-<table align="center">
+<div align="center">
+
+<table>
   <tr>
-    <td align="center" width="200"><strong>System & Tools</strong></td>
-    <td align="center" width="200"><strong>Backend</strong></td>
-    <td align="center" width="200"><strong>Frontend</strong></td>
+    <td align="center" width="220"><strong>Systems & Core</strong></td>
+    <td align="center" width="220"><strong>Backend & APIs</strong></td>
+    <td align="center" width="220"><strong>Frontend & UI</strong></td>
   </tr>
   <tr>
-    <td align="top">
-      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Assembly-000000?style=flat-square&logo=assemblyscript&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" />
+    <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=38BDF8" alt="C" />
+      <img src="https://img.shields.io/badge/Assembly-0D1117?style=flat-square&logo=assemblyscript&logoColor=38BDF8" alt="Assembly" /><br/>
+      <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+      <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=38BDF8" alt="Git" />
     </td>
-    <td align="top">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=FastAPI&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+    <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" /><br/>
+      <img src="https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=38BDF8" alt="Django" />
+      <img src="https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=38BDF8" alt="Flask" /><br/>
+      <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=38BDF8" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-0D1117?style=flat-square&logo=express&logoColor=38BDF8" alt="Express.js" />
     </td>
-    <td align="top">
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/>
-      <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" /><br/>
-      <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+      <img src="https://img.shields.io/badge/Vue.js-0D1117?style=flat-square&logo=vuedotjs&logoColor=38BDF8" alt="Vue.js" /><br/>
+      <img src="https://img.shields.io/badge/TailwindCSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="TailwindCSS" />
+      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=38BDF8" alt="JavaScript" /><br/>
+      <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3" />
     </td>
   </tr>
 </table>
 
-<table align="center">
+<table>
   <tr>
-    <td align="center" width="305"><strong>Databases</strong></td>
-    <td align="center" width="305"><strong>Design & Deployment</strong></td>
+    <td align="center" width="335"><strong>Databases</strong></td>
+    <td align="center" width="335"><strong>Deployment</strong></td>
   </tr>
   <tr>
-    <td align="top" align="center">
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
+    <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Oracle-0D1117?style=flat-square&logo=oracle&logoColor=38BDF8" alt="Oracle" />
     </td>
-    <td align="top" align="center">
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=000000" /><br/>
-      <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white" />
-      <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobe-illustrator&logoColor=white" />
+    <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Netlify-0D1117?style=flat-square&logo=netlify&logoColor=38BDF8" alt="Netlify" />
     </td>
   </tr>
 </table>
+
+</div>
 
 ---
+
+
+## Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yacine%20Dahmani-0D1117?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/yacine-dahmani-7ab956407/)
+[![Email](https://img.shields.io/badge/Email-dahmaniyacine285%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=38BDF8)](mailto:dahmaniyacine285@gmail.com)
+
+</div>
