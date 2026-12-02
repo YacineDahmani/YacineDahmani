@@ -7,7 +7,6 @@
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yacinedahmani.tech-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://www.yacinedahmani.tech/)
-[![GitHub Followers](https://img.shields.io/github/followers/YacineDahmani?style=for-the-badge&logo=github&logoColor=38BDF8&label=Follow&color=0D1117&labelColor=0D1117)](https://github.com/YacineDahmani)
 
 </div>
 
