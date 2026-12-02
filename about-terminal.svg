@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" aria-label="Yacine Dahmani terminal">
+  <style>
+    .bg { fill: #0D1117; stroke: #1E293B; stroke-width: 1.5; }
+    .bar { fill: #161B22; }
+    .title { font: 600 12px 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94A3B8; }
+    .mono { font: 400 13.5px 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .prompt { fill: #4ADE80; }
+    .tilde { fill: #38BDF8; }
+    .cmd { fill: #F8FAFC; }
+    .out { fill: #CBD5E1; }
+    .accent { fill: #38BDF8; font-weight: 600; }
+    .cursor { fill: #38BDF8; animation: blink 1s step-end infinite; }
+
+    .p1 { opacity: 0; animation: show 0.01s 0.2s forwards; }
+    .c1 { clip-path: inset(0 100% 0 0); animation: type 0.5s steps(6, end) 0.4s forwards; }
+    .o1 { opacity: 0; animation: show 0.2s 1.0s forwards; }
+
+    .p2 { opacity: 0; animation: show 0.01s 1.5s forwards; }
+    .c2 { clip-path: inset(0 100% 0 0); animation: type 0.7s steps(13, end) 1.7s forwards; }
+    .o2 { opacity: 0; animation: show 0.25s 2.5s forwards; }
+
+    .p3 { opacity: 0; animation: show 0.01s 3.1s forwards; }
+    .c3 { clip-path: inset(0 100% 0 0); animation: type 0.6s steps(9, end) 3.3s forwards; }
+    .o3 { opacity: 0; animation: show 0.25s 4.0s forwards; }
+
+    @keyframes type { to { clip-path: inset(0 0% 0 0); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="758" height="278" rx="10" />
+  <path class="bar" d="M1 11a10 10 0 0 1 10-10h738a10 10 0 0 1 10 10v25H1V11z" />
+  <circle cx="22" cy="18.5" r="5.5" fill="#FF5F56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#FFBD2E" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27C93F" />
+  <text class="title" x="380" y="22.5" text-anchor="middle">&gt;_ yacine@github:~</text>
+
+  <!-- Command 1 -->
+  <g class="mono p1">
+    <text x="24" y="68"><tspan class="prompt">yacine@github</tspan><tspan class="cmd">:</tspan><tspan class="tilde">~</tspan><tspan class="cmd">$</tspan></text>
+    <text class="cmd c1" x="152" y="68">whoami</text>
+  </g>
+  <text class="mono out o1" x="24" y="94"><tspan class="accent">Yacine Dahmani</tspan> — CS Undergraduate &amp; Software Developer (Algeria)</text>
+
+  <!-- Command 2 -->
+  <g class="mono p2">
+    <text x="24" y="132"><tspan class="prompt">yacine@github</tspan><tspan class="cmd">:</tspan><tspan class="tilde">~</tspan><tspan class="cmd">$</tspan></text>
+    <text class="cmd c2" x="152" y="132">cat about.txt</text>
+  </g>
+  <g class="mono out o2">
+    <text x="24" y="158">I build <tspan class="accent">backend systems</tspan> and clean interfaces with Python, React, and C.</text>
+    <text x="24" y="180">I like keeping code simple, practical, and maintainable.</text>
+  </g>
+
+  <!-- Command 3 -->
+  <g class="mono p3">
+    <text x="24" y="218"><tspan class="prompt">yacine@github</tspan><tspan class="cmd">:</tspan><tspan class="tilde">~</tspan><tspan class="cmd">$</tspan></text>
+    <text class="cmd c3" x="152" y="218">ls focus/</text>
+  </g>
+  <g class="mono o3">
+    <text class="accent" x="24" y="244">low-level-systems/   backend-apis/   full-stack-web/</text>
+    <rect class="cursor" x="458" y="231" width="8" height="16" rx="1" />
+  </g>
+</svg>
