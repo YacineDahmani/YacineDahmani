@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.yacinedahmani.tech/">
-  <img src="https://www.yacinedahmani.tech/favicon/yd-computer-transparent.png" alt="YD-86 Logo" width="84" />
+ <img src="./yd-computer-transparent.png" alt="YD-86 Logo" width="84" />
 </a>
 
 # `YACINE DAHMANI`
